@@ -1,14 +1,14 @@
 # Hi, I'm Aashish Pokhrel 👋
 
 **MS Computer Science @ University of Wyoming** (GPA: 4.0) · Graduating May 2027  
-**Graduate Research Assistant** · Geometric Intelligence Research Lab (GIRL)  
+**Graduate Research Assistant** · Geometric Intelligence Research Lab  
 📍 Laramie, WY · 🌐 [aashishpokhrel.com](https://aashishpokhrel27.github.io/) · 💼 [LinkedIn](https://linkedin.com/in/aashishpokhrel)
 
 ---
 
 ## About Me
 
-I work at the intersection of **Vision-Language Models**, **multimodal retrieval**, and **data engineering**. My research focuses on negation understanding in CLIP-based systems — a fundamental gap in how VLMs handle language. I've published at **CVPR 2026** (GRAIL-V Workshop) and **ICPR 2026**, and I'm targeting WACV 2027 for my next submission.
+I work at the intersection of **Vision-Language Models**, **multimodal retrieval**, and **data engineering**. My research focuses on negation understanding in CLIP-based systems — a fundamental gap in how VLMs handle language. I've published at **CVPR 2026** (GRAIL-V Workshop) and **ICPR 2026**, and have a paper accepted at **WACV 2027**.
 
 Before grad school, I spent 4 years as a **data engineer and BI consultant** building production ETL pipelines and dashboards for Fortune 500 clients across retail and education verticals — work that grounds my research in real systems thinking.
 
@@ -20,6 +20,8 @@ Before grad school, I spent 4 years as a **data engineer and BI consultant** bui
 |---|---|---|
 | *Negation Matters: Training-Free Negation-Aware Image Retrieval* | GRAIL-V Workshop, CVPR 2026 | [Repo](https://github.com/aashishpokhrel27/SpaceVLM-DRC) |
 | *Negation in Vision-Language Models: A Survey* | ICPR 2026 | [Repo](https://github.com/aashishpokhrel27/negation-in-vlms) |
+| *Negation Through Affirmation: Leveraging Positive Evidence in Vision-Language Models* | arXiv preprint, 2026 | [arXiv](https://arxiv.org/abs/2611.15047) |
+| *EgoThermal: An Egocentric RGB-D-T Dataset and Benchmark for Physical Awareness in Wearable Assistive Device* | EOF Workshop, WACV 2027 |  |
 
 ---
 
