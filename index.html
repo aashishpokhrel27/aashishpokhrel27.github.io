@@ -676,10 +676,6 @@
         <span>New preprint on <span class="venue-tag"><a href="https://arxiv.org/abs/2611.15047">arXiv</a></span> — <strong>Negation Through Affirmation: Leveraging Positive Evidence in Vision-Language Models</strong></span>
       </li>
       <li>
-        <span class="news-date">Nov 2026</span>
-        <span>Paper accepted at <span class="venue-tag workshop">EOF @ WACV 2027</span> — <strong>EgoThermal: An Egocentric RGB-D-T Dataset and Benchmark</strong></span>
-      </li>
-      <li>
         <span class="news-date">Oct 2026</span>
         <span>Poster at the <strong>Wyoming Computing Symposium</strong> — <em>Saying No by Asking Yes: Affirmative Decomposition and Evidence Reflection for Frozen CLIP</em></span>
       </li>
@@ -718,23 +714,6 @@
           </div>
           <div class="abstract-panel" id="abstract-naes" style="text-align: justify;">
             Frozen vision-language models often match concepts mentioned in a caption without reliably respecting their negation: a query for "a kitchen with no toaster" favors an image containing a toaster. Yet these models are substantially stronger at matching affirmative descriptions. We exploit this asymmetry with Negation-Aware Evidence Scoring (NAES), which reformulates negated descriptions into affirmative queries and combines their evidence by caption structure. A lightweight text decomposer, NegSplit, extracts negated spans and the remaining affirmative context. For captions with an affirmative remainder, NAES matches that content and applies a presence-based correction for the denial. When no affirmative content remains, it queries the denied object's presence and reflects the evidence around a reference to score the negated description. This yields substantial accuracy gains: with LAION-2B CLIP, NAES achieves 82.4% accuracy on COCO-MCQ and 93.0% on VOC2007-MCQ, surpassing KTN by 2.9 and 0.9 percentage points; with OpenAI CLIP, it exceeds PeakPatch accuracy by 4.4 points on COCO-MCQ and 26.0 points on VOC2007-MCQ. NAES also improves negated-description retrieval on COCO and MSR-VTT. The strongest multiple-choice results use competing descriptions to center and align evidence; retrieval improvements persist without this conditioning. These findings show that separating affirmative matching from denied-object evidence can substantially improve negation-aware ranking.
-          </div>
-        </div>
-      </li>
-
-      <li class="pub-item">
-        <div class="pub-thumb">
-          <div class="pub-thumb-placeholder">EgoThermal</div>
-        </div>
-        <div class="pub-info">
-          <p class="pub-title">EgoThermal: An Egocentric RGB-D-T Dataset and Benchmark for Physical Awareness in Wearable Assistive Device</p>
-          <p class="pub-authors"><a href="https://bipin38.github.io/Portfolio/" class="coauthor">Bipin Ghimire</a>, <span class="me"><b>Aashish Pokhrel</b></span>, <a href="https://pmpaudel.com.np/" class="coauthor">Prashanna Mani Paudel</a> and <a href="https://sheshap.github.io/" class="coauthor">Shivanand Venkanna Sheshappanavar</a></p>
-          <p class="pub-venue"><span class="conf conf-green">EOF Workshop @ WACV 2027</span> (accepted)</p>
-          <div class="pub-links">
-            <a href="#" class="abstract-toggle" data-target="abstract-egothermal">abstract</a>
-          </div>
-          <div class="abstract-panel" id="abstract-egothermal" style="text-align: justify;">
-            For a blind or low-vision user, identifying whether a stove burner is hot may require approaching it closely enough to feel its heat. RGB and depth support recognition and distance estimation, but neither measures surface temperature, and a hot burner can look like a cold one. We introduce EgoThermal, an egocentric RGB-depth-thermal (RGB-D-T) dataset and benchmark captured with a head-mounted prototype, containing 1,768 indoor scenes and 7,598 objects annotated with metric distance, apparent radiometric surface temperature, and, where applicable, operational state, together with 40,078 rule-generated question-answer pairs. Our central finding concerns how frozen vision-language models (VLMs) interpret physical measurements. Across six frozen VLMs, supplying explicit, annotation-derived distance and temperature values improves overall VQA accuracy by about 40 percentage points compared with color-mapped sensor images. In two Qwen models, printing the same values onto RGB images substantially narrows this gap, and measurements extracted from RGB detector boxes also outperform color-mapped inputs. For stove-burner ON/OFF labels assigned by annotators with access to thermal imagery, RGB achieves near-chance discrimination (AUROC 0.51), while thermal reaches 0.83. Thermal also improves hazard localization at a 60&nbsp;°C benchmark threshold. Together, these results support assistive devices that associate sensor measurements with detected objects and supply those values directly to language models. Data, annotations, and code will be made public.
           </div>
         </div>
       </li>
@@ -796,7 +775,6 @@ Providing essential background on VLMs and negation in natural language processi
         <li><b>Post-hoc negation for frozen CLIP.</b> Developed a lightweight framework combining a text decomposer with fewer than 2M parameters and a single-parameter polarity correction. Improved multiple-choice negation accuracy from 74.3% to 79.8% on COCO and from 81.1% to 89.3% on VOC2007 against evaluated post-hoc baselines. Diagnosed limitations of rotation-based correction through bootstrap confidence intervals, per-object calibration, and angular zone analysis. Manuscript in preparation.</li>
         <li><b>SpaceVLM-DRC.</b> Developed a training-free retrieval approach combining LLM-based query decomposition with dynamic embedding repulsion; achieved 53.0% R@5 on MSRVTT Retrieval-Neg.</li>
         <li><b>Cultural heritage demo.</b> Built a web demo of negation-aware image retrieval over a large collection, running on the university HPC cluster.</li>
-        <li><b>EgoThermal.</b> Aligned depth and thermal camera streams for an egocentric RGB-D-T dataset and benchmark for wearable assistive devices, tested the pipeline on edge hardware (NVIDIA Jetson and Raspberry Pi), and annotated about 500 images.</li>
         <li><b>3D benchmarks.</b> Annotated approximately 800 samples for human evaluation of unsolvable-problem detection in 3D-LLMs (UPD-3D). Cleaned approximately 1,200 meshes in MeshLab for GroceryWild500, a novel-view-synthesis benchmark of grocery-store scenes.</li>
       </ul>
     </div>
